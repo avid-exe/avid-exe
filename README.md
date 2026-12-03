@@ -49,8 +49,8 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![CSS3](https://custom-icon-badges.demolab.com/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PowerShell](https://custom-icon-badges.demolab.com/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
@@ -70,7 +70,7 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
+![REST API](https://custom-icon-badges.demolab.com/badge/REST_API-005571?style=for-the-badge&logo=code&logoColor=white)
 
 #### Databases
 
@@ -81,18 +81,18 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 #### Artificial Intelligence
 
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
+![Groq](https://custom-icon-badges.demolab.com/badge/Groq-F55036?style=for-the-badge&logo=zap&logoColor=white)
 ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-228B22?style=for-the-badge)
+![LLM Integration](https://custom-icon-badges.demolab.com/badge/LLM_Integration-412991?style=for-the-badge&logo=cpu&logoColor=white)
+![Prompt Engineering](https://custom-icon-badges.demolab.com/badge/Prompt_Engineering-228B22?style=for-the-badge&logo=terminal&logoColor=white)
 
 #### Cybersecurity & Operating Systems
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![Networking](https://img.shields.io/badge/Networking-1679A7?style=for-the-badge)
-![Web Security](https://img.shields.io/badge/Web_Security-CC0000?style=for-the-badge)
-![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white)
+![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
+![Networking](https://custom-icon-badges.demolab.com/badge/Networking-1679A7?style=for-the-badge&logo=globe&logoColor=white)
+![Web Security](https://custom-icon-badges.demolab.com/badge/Web_Security-CC0000?style=for-the-badge&logo=shield&logoColor=white)
+![SSH](https://custom-icon-badges.demolab.com/badge/SSH-4D4D4D?style=for-the-badge&logo=terminal&logoColor=white)
 
 #### Cloud & Infrastructure
 
@@ -105,7 +105,7 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 #### Design & Development Tools
 
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://custom-icon-badges.demolab.com/badge/VS_Code-007ACC?style=for-the-badge&logo=vsc&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
 
 #### Geospatial Technologies
@@ -202,7 +202,9 @@ Exploring security through practical research, authorized testing, continuous le
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=avid-exe&theme=github-dark&hide_border=true&area=true&color=39d353&line=39d353&point=ffffff" alt="Contribution Graph" width="100%" />
+  <a href="https://github.com/avid-exe">
+    <img src="https://ghchart.rshah.org/228B22/avid-exe" alt="GitHub Contribution Calendar" width="100%" />
+  </a>
 </div>
 
 <br />
