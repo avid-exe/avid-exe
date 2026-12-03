@@ -5,34 +5,40 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=228B22&center=true&vCenter=true&width=650&lines=Security+Researcher;Full-Stack+Developer;UI%2FUX+Designer;AI+Integration;Digital+Product+Builder" alt="Typing SVG" />
 </div>
 
+<br />
+
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=avid-exe&style=flat-square&color=228B22" alt="Profile views" />
   &nbsp;
-  <img src="https://img.shields.io/github/followers/avid-exe?style=flat-square&logo=github&label=Followers&color=228B22" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/avid-exe?style=flat-square&logo=github&label=Followers&color=238636" alt="Followers" />
 </div>
 
 ---
 
 ### About Me
 
-Cybersecurity student, security researcher, developer and digital product designer based in Nigeria.
+Cybersecurity student, security researcher, developer and digital product designer based in **Nigeria**.
 
-I work at the intersection of security, software development, artificial intelligence and design. I enjoy exploring how systems work, identifying weaknesses and building digital products that solve real-world problems.
+I work at the intersection of **cybersecurity, software development, artificial intelligence and design**. I enjoy understanding how systems work, identifying vulnerabilities and building digital products that solve real-world problems.
 
-My projects span web applications, mobile applications, AI-powered platforms, backend infrastructure and administrative systems.
+My work spans web and mobile applications, AI-powered platforms, backend infrastructure, automation and administrative systems.
 
 <details>
-<summary><b>Areas of Interest</b></summary>
+<summary><b>What I care about</b></summary>
+<br />
 
+- Building secure, functional and user-friendly digital products
 - Web application security and vulnerability research
 - Artificial intelligence and LLM integration
-- Full-stack web and mobile development
-- UI/UX and digital product design
-- Linux, networking and server administration
-- Cloud infrastructure and deployment
-- Automation and scripting
+- Clean interfaces and intuitive user experiences
+- Backend architecture and scalable infrastructure
+- Automation, experimentation and continuous learning
 
 </details>
+
+### Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/avid-exe)
 
 ---
 
@@ -40,64 +46,91 @@ My projects span web applications, mobile applications, AI-powered platforms, ba
 
 #### Languages & Scripting
 
-[![Languages](https://skillicons.dev/icons?i=python,js,html,css,bash,powershell&theme=dark)](https://skillicons.dev)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 #### Frontend & Mobile
 
-[![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind,androidstudio&theme=dark)](https://skillicons.dev)
-
-<img src="https://cdn.simpleicons.org/shadcnui/FFFFFF" width="45" height="45" alt="shadcn/ui" title="shadcn/ui" /> &nbsp;
-<img src="https://cdn.simpleicons.org/capacitor/119EFF" width="45" height="45" alt="Capacitor" title="Capacitor" />
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 
 #### Backend & APIs
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark)](https://skillicons.dev)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
 
-#### Databases & Authentication
+#### Databases
 
-[![Databases](https://skillicons.dev/icons?i=postgres,sqlite,supabase,firebase&theme=dark)](https://skillicons.dev)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
 #### Artificial Intelligence
 
-<img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="45" height="45" alt="Ollama" title="Ollama" /> &nbsp;
-<img src="https://cdn.simpleicons.org/groq/F55036" width="45" height="45" alt="Groq" title="Groq" /> &nbsp;
-<img src="https://cdn.simpleicons.org/meta/0467DF" width="45" height="45" alt="Meta Llama" title="Meta Llama" />
-
-LLM Integration · Prompt Engineering · AI APIs · Local Model Deployment
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=groq&logoColor=white)
+![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
+![LLM Integration](https://img.shields.io/badge/LLM_Integration-412991?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-228B22?style=for-the-badge)
 
 #### Cybersecurity & Operating Systems
 
-[![Security](https://skillicons.dev/icons?i=linux,bash,powershell,windows&theme=dark)](https://skillicons.dev)
-
-Web Security · Vulnerability Research · Networking · Access Control
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![Networking](https://img.shields.io/badge/Networking-1679A7?style=for-the-badge)
+![Web Security](https://img.shields.io/badge/Web_Security-CC0000?style=for-the-badge)
+![SSH](https://img.shields.io/badge/SSH-4D4D4D?style=for-the-badge&logo=gnubash&logoColor=white)
 
 #### Cloud & Infrastructure
 
-[![Infrastructure](https://skillicons.dev/icons?i=vercel,linux,git,github&theme=dark)](https://skillicons.dev)
-
-<img src="https://cdn.simpleicons.org/render/46E3B7" width="45" height="45" alt="Render" title="Render" /> &nbsp;
-<img src="https://cdn.simpleicons.org/pm2/2B037A" width="45" height="45" alt="PM2" title="PM2" />
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 #### Design & Development Tools
 
-[![Tools](https://skillicons.dev/icons?i=vscode,figma&theme=dark)](https://skillicons.dev)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
+
+#### Geospatial Technologies
+
+![ArcGIS](https://img.shields.io/badge/ArcGIS-2C7AC3?style=for-the-badge&logo=arcgis&logoColor=white)
 
 ---
 
-### Selected Projects
+### Selected Work
 
-| Project | Description | Status |
-| :--- | :--- | :--- |
-| **Atlas** | AI-powered university assistant designed to simplify access to academic information and student resources. | [Live](https://unilesa-atlas.vercel.app/) |
-| **Volt** | Area-based electricity monitoring and student community platform with web and Android applications. | In development |
-| **CyberSec Attendance** | Digital attendance management system with a custom interface and backend integration. | [Live](https://cybersec-attendance-e7cf.onrender.com/) |
+> Building digital products focused on practical problems, accessibility, intelligent systems and user experience.
+
+| Project | What I built | Stack | Access |
+| :--- | :--- | :--- | :---: |
+| **Atlas** | AI-powered university assistant built for UNILESA students, featuring a custom knowledge base, intelligent response routing, conversation persistence and administrative analytics. | Node.js · Express · Python · Groq · Ollama · SQLite | [Live](https://unilesa-atlas.vercel.app/) |
+| **Volt** | Area-based electricity monitoring and student community platform for web and Android, with authentication, community features and administrative controls in development. | React · Vite · Supabase · PostgreSQL · Capacitor | `In Development` |
+| **CyberSec Attendance** | Digital student attendance management system featuring an interactive interface, attendance collection and PIN-protected record access. | Python · Flask · JavaScript · Firebase · Three.js | [Live](https://cybersec-attendance-e7cf.onrender.com/) |
 
 <details>
 <summary><b>Project Architecture & Technologies</b></summary>
+<br />
 
 #### Atlas
 
-An AI-powered platform built for UNILESA students, providing access to university information, academic resources and student opportunities.
+An intelligent university assistant designed to simplify access to academic information, university resources and student opportunities.
 
 - Custom university knowledge base
 - Groq and self-hosted Ollama integration
@@ -107,43 +140,34 @@ An AI-powered platform built for UNILESA students, providing access to universit
 - Prompt injection filtering
 - Student feedback and administrative analytics
 
-**Stack**
-
-![Atlas Stack](https://skillicons.dev/icons?i=nodejs,express,python,sqlite,linux,vercel&theme=dark)
-
-**Website:** [unilesa-atlas.vercel.app](https://unilesa-atlas.vercel.app/)
+**Stack:** Node.js, Express, Python, SQLite, Groq, Ollama, Linux and Vercel.
 
 #### Volt
 
-An electricity monitoring and community platform designed to help students stay informed about power availability in their respective areas.
+An electricity monitoring and student community platform designed to help students stay informed about electricity availability in their respective areas.
+
+Features and development scope:
 
 - Area-based electricity status monitoring
 - Student profiles and community groups
 - Authentication and database integration
 - Role-based administration
 - Android application
-- Electricity scheduling and community reporting
+- Electricity scheduling
+- Community reporting
 
-**Stack**
-
-![Volt Stack](https://skillicons.dev/icons?i=react,vite,tailwind,supabase,postgres,androidstudio&theme=dark)
-
-**Status:** In active development.
+**Stack:** React, Vite, Tailwind CSS, shadcn/ui, Supabase, PostgreSQL and Capacitor.
 
 #### CyberSec Attendance
 
-A digital attendance management system designed to simplify student attendance collection and record management.
+A digital attendance management system designed to simplify attendance collection and record management.
 
 - Digital student attendance collection
-- Custom interactive user interface
+- Interactive Three.js interface
 - Attendance record management
 - PIN-protected attendance access
 
-**Stack**
-
-![Attendance Stack](https://skillicons.dev/icons?i=python,flask,js,html,css,firebase&theme=dark)
-
-**Website:** [CyberSec Attendance](https://cybersec-attendance-e7cf.onrender.com/)
+**Stack:** Python, Flask, JavaScript, HTML, CSS, Firebase and Render.
 
 </details>
 
@@ -151,21 +175,25 @@ A digital attendance management system designed to simplify student attendance c
 
 ### Security Research
 
+My security interests focus on understanding application behaviour, identifying weaknesses and improving the security of digital systems.
+
 ```text
 01. Web Application Security
 02. Vulnerability Research
-03. Network Security
-04. Linux Fundamentals
+03. Information Gathering & Reconnaissance
+04. Network Security
 05. Authentication & Access Control
-06. AI Security & Prompt Injection
-07. Information Gathering & Reconnaissance
+06. Linux & System Security
+07. AI Security & Prompt Injection
 ```
 
-Exploring security through practical research, controlled testing, continuous learning and responsible disclosure.
+Exploring security through practical research, authorized testing, continuous learning and responsible disclosure.
 
 ---
 
 ### GitHub Analytics
+
+<br />
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=avid-exe&theme=dark&hide_border=true&background=0D1117&ring=228B22&fire=228B22&currStreakLabel=228B22" alt="GitHub streak" />
@@ -189,18 +217,13 @@ Exploring security through practical research, controlled testing, continuous le
 
 ```text
 > Building intelligent and secure digital products
-> Exploring web application vulnerabilities
-> Developing AI-powered applications
-> Improving backend architecture and infrastructure
-> Building scalable web and mobile experiences
+> Web application security and vulnerability research
+> AI integration and local language model deployment
+> Full-stack web and mobile development
+> Backend architecture and cloud infrastructure
+> Networking, automation and system administration
 > Continuous learning and experimentation
 ```
-
----
-
-### Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/avid-exe)
 
 ---
 
