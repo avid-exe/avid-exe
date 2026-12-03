@@ -202,7 +202,7 @@ Exploring security through practical research, authorized testing, continuous le
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=avid-exe&bg_color=0d1117&color=228B22&line=228B22&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=avid-exe&theme=github-dark&hide_border=true&area=true&color=39d353&line=39d353&point=ffffff" alt="Contribution Graph" width="100%" />
 </div>
 
 <br />
