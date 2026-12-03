@@ -17,7 +17,7 @@
 
 ### About Me
 
-Cybersecurity student, security researcher, developer and digital product designer based in **Nigeria**.
+Security researcher, developer and digital product designer based in **Nigeria**.
 
 I work at the intersection of **cybersecurity, software development, artificial intelligence and design**. I enjoy understanding how systems work, identifying vulnerabilities and building digital products that solve real-world problems.
 
