@@ -36,52 +36,51 @@ My projects span web applications, mobile applications, AI-powered platforms, ba
 
 ---
 
-### Technical Arsenal
+### Tech Stack
 
-#### Languages
+#### Languages & Scripting
 
-![Python](https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=3776AB)
-![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-181818?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-181818?style=for-the-badge&logo=css3&logoColor=1572B6)
-![PowerShell](https://img.shields.io/badge/PowerShell-181818?style=for-the-badge&logo=powershell&logoColor=5391FE)
+[![Languages](https://skillicons.dev/icons?i=python,js,html,css,bash,powershell&theme=dark)](https://skillicons.dev)
 
 #### Frontend & Mobile
 
-![React](https://img.shields.io/badge/React-181818?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-181818?style=for-the-badge&logo=vite&logoColor=646CFF)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-181818?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-181818?style=for-the-badge&logo=shadcnui&logoColor=white)
-![Capacitor](https://img.shields.io/badge/Capacitor-181818?style=for-the-badge&logo=capacitor&logoColor=119EFF)
-![Android Studio](https://img.shields.io/badge/Android_Studio-181818?style=for-the-badge&logo=androidstudio&logoColor=3DDC84)
+[![Frontend](https://skillicons.dev/icons?i=react,vite,tailwind,androidstudio&theme=dark)](https://skillicons.dev)
 
-#### Backend & Databases
+<img src="https://cdn.simpleicons.org/shadcnui/FFFFFF" width="45" height="45" alt="shadcn/ui" title="shadcn/ui" /> &nbsp;
+<img src="https://cdn.simpleicons.org/capacitor/119EFF" width="45" height="45" alt="Capacitor" title="Capacitor" />
 
-![Node.js](https://img.shields.io/badge/Node.js-181818?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Express](https://img.shields.io/badge/Express.js-181818?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-181818?style=for-the-badge&logo=flask&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
-![Firebase](https://img.shields.io/badge/Firebase-181818?style=for-the-badge&logo=firebase&logoColor=FFCA28)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=for-the-badge&logo=postgresql&logoColor=4169E1)
-![SQLite](https://img.shields.io/badge/SQLite-181818?style=for-the-badge&logo=sqlite&logoColor=44A6D9)
+#### Backend & APIs
+
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,flask&theme=dark)](https://skillicons.dev)
+
+#### Databases & Authentication
+
+[![Databases](https://skillicons.dev/icons?i=postgres,sqlite,supabase,firebase&theme=dark)](https://skillicons.dev)
 
 #### Artificial Intelligence
 
-![Ollama](https://img.shields.io/badge/Ollama-181818?style=for-the-badge&logo=ollama&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-181818?style=for-the-badge&logoColor=F55036)
-![Llama](https://img.shields.io/badge/Llama-181818?style=for-the-badge&logo=meta&logoColor=0467DF)
-![LLM Integration](https://img.shields.io/badge/LLM_Integration-181818?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-181818?style=for-the-badge)
+<img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="45" height="45" alt="Ollama" title="Ollama" /> &nbsp;
+<img src="https://cdn.simpleicons.org/groq/F55036" width="45" height="45" alt="Groq" title="Groq" /> &nbsp;
+<img src="https://cdn.simpleicons.org/meta/0467DF" width="45" height="45" alt="Meta Llama" title="Meta Llama" />
 
-#### Infrastructure & Developer Tools
+LLM Integration · Prompt Engineering · AI APIs · Local Model Deployment
 
-![Linux](https://img.shields.io/badge/Linux-181818?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Git](https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-181818?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-181818?style=for-the-badge&logo=render&logoColor=46E3B7)
-![PM2](https://img.shields.io/badge/PM2-181818?style=for-the-badge&logo=pm2&logoColor=2B037A)
-![VS Code](https://img.shields.io/badge/VS_Code-181818?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+#### Cybersecurity & Operating Systems
+
+[![Security](https://skillicons.dev/icons?i=linux,bash,powershell,windows&theme=dark)](https://skillicons.dev)
+
+Web Security · Vulnerability Research · Networking · Access Control
+
+#### Cloud & Infrastructure
+
+[![Infrastructure](https://skillicons.dev/icons?i=vercel,linux,git,github&theme=dark)](https://skillicons.dev)
+
+<img src="https://cdn.simpleicons.org/render/46E3B7" width="45" height="45" alt="Render" title="Render" /> &nbsp;
+<img src="https://cdn.simpleicons.org/pm2/2B037A" width="45" height="45" alt="PM2" title="PM2" />
+
+#### Design & Development Tools
+
+[![Tools](https://skillicons.dev/icons?i=vscode,figma&theme=dark)](https://skillicons.dev)
 
 ---
 
@@ -98,6 +97,8 @@ My projects span web applications, mobile applications, AI-powered platforms, ba
 
 #### Atlas
 
+An AI-powered platform built for UNILESA students, providing access to university information, academic resources and student opportunities.
+
 - Custom university knowledge base
 - Groq and self-hosted Ollama integration
 - Intent-based response architecture
@@ -106,9 +107,15 @@ My projects span web applications, mobile applications, AI-powered platforms, ba
 - Prompt injection filtering
 - Student feedback and administrative analytics
 
-**Stack:** Node.js, Express, Python, SQLite, Groq, Ollama, Vercel, Linux.
+**Stack**
+
+![Atlas Stack](https://skillicons.dev/icons?i=nodejs,express,python,sqlite,linux,vercel&theme=dark)
+
+**Website:** [unilesa-atlas.vercel.app](https://unilesa-atlas.vercel.app/)
 
 #### Volt
+
+An electricity monitoring and community platform designed to help students stay informed about power availability in their respective areas.
 
 - Area-based electricity status monitoring
 - Student profiles and community groups
@@ -117,16 +124,26 @@ My projects span web applications, mobile applications, AI-powered platforms, ba
 - Android application
 - Electricity scheduling and community reporting
 
-**Stack:** React, Vite, Tailwind CSS, shadcn/ui, Supabase, PostgreSQL, Capacitor.
+**Stack**
+
+![Volt Stack](https://skillicons.dev/icons?i=react,vite,tailwind,supabase,postgres,androidstudio&theme=dark)
+
+**Status:** In active development.
 
 #### CyberSec Attendance
+
+A digital attendance management system designed to simplify student attendance collection and record management.
 
 - Digital student attendance collection
 - Custom interactive user interface
 - Attendance record management
 - PIN-protected attendance access
 
-**Stack:** Python, Flask, JavaScript, HTML, CSS, Firebase, Render.
+**Stack**
+
+![Attendance Stack](https://skillicons.dev/icons?i=python,flask,js,html,css,firebase&theme=dark)
+
+**Website:** [CyberSec Attendance](https://cybersec-attendance-e7cf.onrender.com/)
 
 </details>
 
@@ -135,12 +152,13 @@ My projects span web applications, mobile applications, AI-powered platforms, ba
 ### Security Research
 
 ```text
-Web Application Security
-Vulnerability Research
-Network Security
-Linux Fundamentals
-Authentication & Access Control
-AI Security & Prompt Injection
+01. Web Application Security
+02. Vulnerability Research
+03. Network Security
+04. Linux Fundamentals
+05. Authentication & Access Control
+06. AI Security & Prompt Injection
+07. Information Gathering & Reconnaissance
 ```
 
 Exploring security through practical research, controlled testing, continuous learning and responsible disclosure.
@@ -153,9 +171,13 @@ Exploring security through practical research, controlled testing, continuous le
   <img src="https://streak-stats.demolab.com/?user=avid-exe&theme=dark&hide_border=true&background=0D1117&ring=228B22&fire=228B22&currStreakLabel=228B22" alt="GitHub streak" />
 </div>
 
+<br />
+
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=avid-exe&bg_color=0d1117&color=228B22&line=228B22&point=ffffff&area=true&hide_border=true" alt="Contribution graph" width="100%" />
 </div>
+
+<br />
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
@@ -176,10 +198,16 @@ Exploring security through practical research, controlled testing, continuous le
 
 ---
 
+### Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white)](https://github.com/avid-exe)
+
+---
+
 <div align="center">
 
   **Research. Design. Build. Secure.**
 
-  [GitHub](https://github.com/avid-exe)
+  <sub>Always learning. Always building.</sub>
 
 </div>
