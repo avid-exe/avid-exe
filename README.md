@@ -2,7 +2,7 @@
 # av¡đホ
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=228B22&center=true&vCenter=true&width=650&lines=Security+Researcher;Full-Stack+Developer;UI%2FUX+Designer;AI+Integration;Digital+Product+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=228B22&center=true&vCenter=true&width=650&lines=AI+Security;Agentic+Security;Full-Stack+Developer;UI%2FUX+Designer;AI+Integration;Digital+Product+Builder" alt="Typing SVG" />
 </div>
 
 <br />
@@ -17,7 +17,7 @@
 
 ### About Me
 
-Security researcher, developer and digital product designer based in **Nigeria**.
+I build software and design digital products in **Nigeria**, with a focus on **AI Security** and **Agentic Security**.
 
 I work at the intersection of **cybersecurity, software development, artificial intelligence and design**. I enjoy understanding how systems work, identifying vulnerabilities and building digital products that solve real-world problems.
 
@@ -44,7 +44,7 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 
 ### Tech Stack
 
-#### Languages & Scripting
+#### Languages, Markup & Scripting
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -62,45 +62,73 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-34495E?style=for-the-badge)
+![highlight.js](https://img.shields.io/badge/highlight.js-34495E?style=for-the-badge)
 
 #### Backend & APIs
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
 ![REST API](https://custom-icon-badges.demolab.com/badge/REST_API-005571?style=for-the-badge&logo=code&logoColor=white)
+![NDJSON Streaming](https://img.shields.io/badge/NDJSON%20Streaming-34495E?style=for-the-badge)
+![dotenv](https://img.shields.io/badge/dotenv-34495E?style=for-the-badge)
 
-#### Databases
+#### Databases & Backend Services
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![better-sqlite3](https://img.shields.io/badge/better--sqlite3-34495E?style=for-the-badge)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
 
-#### Artificial Intelligence
+#### AI & Knowledge Retrieval
 
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![Groq](https://custom-icon-badges.demolab.com/badge/Groq-F55036?style=for-the-badge&logo=zap&logoColor=white)
 ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![LLM Integration](https://custom-icon-badges.demolab.com/badge/LLM_Integration-412991?style=for-the-badge&logo=cpu&logoColor=white)
 ![Prompt Engineering](https://custom-icon-badges.demolab.com/badge/Prompt_Engineering-228B22?style=for-the-badge&logo=terminal&logoColor=white)
+![Intent Matching](https://img.shields.io/badge/Intent%20Matching-34495E?style=for-the-badge)
+![Crawl4AI](https://img.shields.io/badge/Crawl4AI-34495E?style=for-the-badge)
 
-#### Cybersecurity & Operating Systems
+#### AI & Application Security
+
+![AI Security](https://img.shields.io/badge/AI%20Security-34495E?style=for-the-badge)
+![Agentic Security](https://img.shields.io/badge/Agentic%20Security-34495E?style=for-the-badge)
+![Web Security](https://custom-icon-badges.demolab.com/badge/Web_Security-CC0000?style=for-the-badge&logo=shield&logoColor=white)
+![Cloudflare Turnstile](https://img.shields.io/badge/Cloudflare%20Turnstile-34495E?style=for-the-badge)
+![express-rate-limit](https://img.shields.io/badge/express--rate--limit-34495E?style=for-the-badge)
+![CORS](https://img.shields.io/badge/CORS-34495E?style=for-the-badge)
+![CSP](https://img.shields.io/badge/CSP-34495E?style=for-the-badge)
+![HMAC](https://img.shields.io/badge/HMAC-34495E?style=for-the-badge)
+![scrypt](https://img.shields.io/badge/scrypt-34495E?style=for-the-badge)
+
+#### Operating Systems & Networking
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Windows](https://custom-icon-badges.demolab.com/badge/Windows-0078D4?style=for-the-badge&logo=windows11&logoColor=white)
 ![Networking](https://custom-icon-badges.demolab.com/badge/Networking-1679A7?style=for-the-badge&logo=globe&logoColor=white)
-![Web Security](https://custom-icon-badges.demolab.com/badge/Web_Security-CC0000?style=for-the-badge&logo=shield&logoColor=white)
 ![SSH](https://custom-icon-badges.demolab.com/badge/SSH-4D4D4D?style=for-the-badge&logo=terminal&logoColor=white)
 
-#### Cloud & Infrastructure
+#### Hosting, Storage & Backups
 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![InstaBox](https://img.shields.io/badge/InstaBox-34495E?style=for-the-badge)
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
+![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-34495E?style=for-the-badge)
+![AWS SDK for S3](https://img.shields.io/badge/AWS%20SDK%20for%20S3-34495E?style=for-the-badge)
+![AES-256-GCM](https://img.shields.io/badge/AES--256--GCM-34495E?style=for-the-badge)
+
+#### Version Control, Testing & Monitoring
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-34495E?style=for-the-badge)
+![Node.js Test Runner](https://img.shields.io/badge/Node.js%20Test%20Runner-34495E?style=for-the-badge)
+![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-34495E?style=for-the-badge)
 
 #### Design & Development Tools
 
@@ -185,6 +213,7 @@ My security interests focus on understanding application behaviour, identifying 
 05. Authentication & Access Control
 06. Linux & System Security
 07. AI Security & Prompt Injection
+08. Agentic Security & Tool Permissions
 ```
 
 Exploring security through practical research, authorized testing, continuous learning and responsible disclosure.
