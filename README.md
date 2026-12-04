@@ -5,19 +5,19 @@ Software Developer · AI Security · Nigeria
 
 ---
 
-I build software and digital products at the intersection of **artificial intelligence, cybersecurity and design**.
-
-I'm particularly interested in AI security, agentic systems and building secure, practical applications.
+I build software and digital products at the intersection of **artificial intelligence, cybersecurity and design**, with a focus on AI security and agentic systems.
 
 ### Currently building
 
-[**Atlas**](https://unilesa-atlas.vercel.app/) — An AI-powered university assistant for UNILESA students, simplifying access to academic information, resources and student opportunities.
+**Atlas** — An AI-powered university assistant for UNILESA students, simplifying access to academic information, resources and student opportunities.
+
+[Website](https://atlaspage-psi.vercel.app/) · [Assistant](https://unilesa-atlas.vercel.app/) · [Library](https://atlas-library-henna.vercel.app/)
 
 **Volt** — An electricity monitoring and student community platform for web and Android.
 
 ### Other work
 
-[**CyberSec Attendance**](https://cybersec-attendance-e7cf.onrender.com/) — A digital attendance management system built to simplify student attendance collection and record management.
+[**CyberSec Attendance**](https://cybersec-attendance-e7cf.onrender.com/) — A digital attendance management system for student attendance collection and record management.
 
 ### Engineering
 
@@ -32,7 +32,7 @@ AI Security · Agentic Security · Web Application Security · Vulnerability Res
 
 ### Background
 
-**Interspatial Technologies Nigeria Limited** · Industrial Trainee  
+[**Interspatial Technologies**](https://interspatial.com.ng/) · Industrial Trainee  
 **University of Ilesa** · Cybersecurity
 
 ---
