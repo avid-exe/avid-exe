@@ -62,8 +62,8 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 ![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
-![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-34495E?style=for-the-badge)
-![highlight.js](https://img.shields.io/badge/highlight.js-34495E?style=for-the-badge)
+![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-34495E?style=for-the-badge&logo=javascript&logoColor=white)
+![highlight.js](https://custom-icon-badges.demolab.com/badge/highlight.js-34495E?style=for-the-badge&logo=code&logoColor=white)
 
 #### Backend & APIs
 
@@ -71,14 +71,14 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![REST API](https://custom-icon-badges.demolab.com/badge/REST_API-005571?style=for-the-badge&logo=code&logoColor=white)
-![NDJSON Streaming](https://img.shields.io/badge/NDJSON%20Streaming-34495E?style=for-the-badge)
-![dotenv](https://img.shields.io/badge/dotenv-34495E?style=for-the-badge)
+![NDJSON Streaming](https://img.shields.io/badge/NDJSON%20Streaming-34495E?style=for-the-badge&logo=json&logoColor=white)
+![dotenv](https://img.shields.io/badge/dotenv-34495E?style=for-the-badge&logo=dotenv&logoColor=white)
 
 #### Databases & Backend Services
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
-![better-sqlite3](https://img.shields.io/badge/better--sqlite3-34495E?style=for-the-badge)
+![better-sqlite3](https://img.shields.io/badge/better--sqlite3-34495E?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Firestore](https://img.shields.io/badge/Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
@@ -90,20 +90,20 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 ![Llama](https://img.shields.io/badge/Llama-0467DF?style=for-the-badge&logo=meta&logoColor=white)
 ![LLM Integration](https://custom-icon-badges.demolab.com/badge/LLM_Integration-412991?style=for-the-badge&logo=cpu&logoColor=white)
 ![Prompt Engineering](https://custom-icon-badges.demolab.com/badge/Prompt_Engineering-228B22?style=for-the-badge&logo=terminal&logoColor=white)
-![Intent Matching](https://img.shields.io/badge/Intent%20Matching-34495E?style=for-the-badge)
-![Crawl4AI](https://img.shields.io/badge/Crawl4AI-34495E?style=for-the-badge)
+![Intent Matching](https://custom-icon-badges.demolab.com/badge/Intent%20Matching-34495E?style=for-the-badge&logo=cpu&logoColor=white)
+![Crawl4AI](https://custom-icon-badges.demolab.com/badge/Crawl4AI-34495E?style=for-the-badge&logo=globe&logoColor=white)
 
 #### AI & Application Security
 
-![AI Security](https://img.shields.io/badge/AI%20Security-34495E?style=for-the-badge)
-![Agentic Security](https://img.shields.io/badge/Agentic%20Security-34495E?style=for-the-badge)
+![AI Security](https://custom-icon-badges.demolab.com/badge/AI%20Security-34495E?style=for-the-badge&logo=shield&logoColor=white)
+![Agentic Security](https://custom-icon-badges.demolab.com/badge/Agentic%20Security-34495E?style=for-the-badge&logo=cpu&logoColor=white)
 ![Web Security](https://custom-icon-badges.demolab.com/badge/Web_Security-CC0000?style=for-the-badge&logo=shield&logoColor=white)
-![Cloudflare Turnstile](https://img.shields.io/badge/Cloudflare%20Turnstile-34495E?style=for-the-badge)
-![express-rate-limit](https://img.shields.io/badge/express--rate--limit-34495E?style=for-the-badge)
-![CORS](https://img.shields.io/badge/CORS-34495E?style=for-the-badge)
-![CSP](https://img.shields.io/badge/CSP-34495E?style=for-the-badge)
-![HMAC](https://img.shields.io/badge/HMAC-34495E?style=for-the-badge)
-![scrypt](https://img.shields.io/badge/scrypt-34495E?style=for-the-badge)
+![Cloudflare Turnstile](https://img.shields.io/badge/Cloudflare%20Turnstile-34495E?style=for-the-badge&logo=cloudflare&logoColor=white)
+![express-rate-limit](https://img.shields.io/badge/express--rate--limit-34495E?style=for-the-badge&logo=express&logoColor=white)
+![CORS](https://custom-icon-badges.demolab.com/badge/CORS-34495E?style=for-the-badge&logo=globe&logoColor=white)
+![CSP](https://custom-icon-badges.demolab.com/badge/CSP-34495E?style=for-the-badge&logo=shield&logoColor=white)
+![HMAC](https://custom-icon-badges.demolab.com/badge/HMAC-34495E?style=for-the-badge&logo=key&logoColor=white)
+![scrypt](https://custom-icon-badges.demolab.com/badge/scrypt-34495E?style=for-the-badge&logo=lock&logoColor=white)
 
 #### Operating Systems & Networking
 
@@ -116,19 +116,19 @@ My work spans web and mobile applications, AI-powered platforms, backend infrast
 
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
-![InstaBox](https://img.shields.io/badge/InstaBox-34495E?style=for-the-badge)
+![InstaBox](https://custom-icon-badges.demolab.com/badge/InstaBox-34495E?style=for-the-badge&logo=server&logoColor=white)
 ![PM2](https://img.shields.io/badge/PM2-2B037A?style=for-the-badge&logo=pm2&logoColor=white)
-![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-34495E?style=for-the-badge)
-![AWS SDK for S3](https://img.shields.io/badge/AWS%20SDK%20for%20S3-34495E?style=for-the-badge)
-![AES-256-GCM](https://img.shields.io/badge/AES--256--GCM-34495E?style=for-the-badge)
+![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-34495E?style=for-the-badge&logo=cloudflare&logoColor=white)
+![AWS SDK for S3](https://custom-icon-badges.demolab.com/badge/AWS%20SDK%20for%20S3-34495E?style=for-the-badge&logo=database&logoColor=white)
+![AES-256-GCM](https://custom-icon-badges.demolab.com/badge/AES--256--GCM-34495E?style=for-the-badge&logo=lock&logoColor=white)
 
 #### Version Control, Testing & Monitoring
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-34495E?style=for-the-badge)
-![Node.js Test Runner](https://img.shields.io/badge/Node.js%20Test%20Runner-34495E?style=for-the-badge)
-![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-34495E?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-34495E?style=for-the-badge&logo=githubactions&logoColor=white)
+![Node.js Test Runner](https://img.shields.io/badge/Node.js%20Test%20Runner-34495E?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Telegram Bot API](https://img.shields.io/badge/Telegram%20Bot%20API-34495E?style=for-the-badge&logo=telegram&logoColor=white)
 
 #### Design & Development Tools
 
