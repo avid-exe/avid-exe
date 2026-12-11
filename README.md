@@ -13,7 +13,7 @@ I build software and digital products at the intersection of **artificial intell
 
 [Website](https://atlaspage-psi.vercel.app/) · [Assistant](https://unilesa-atlas.vercel.app/) · [Library](https://atlas-library-henna.vercel.app/)
 
-**Volt** — An electricity monitoring and student community platform for web and Android.
+**Lyte** — An electricity monitoring and student community platform for web and Android.
 
 ### Other work
 
