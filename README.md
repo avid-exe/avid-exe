@@ -1,7 +1,7 @@
 
 # av¡đホ
 
-Software Developer · AI Security · Nigeria
+Creative Developer · AI Security · Nigeria
 
 ---
 
