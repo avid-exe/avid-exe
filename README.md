@@ -11,7 +11,7 @@ I build software and digital products at the intersection of **artificial intell
 
 **Atlas** — An AI-powered university assistant for UNILESA students, simplifying access to academic information, resources and student opportunities.
 
-[Website](https://atlaspage-psi.vercel.app/) · [Assistant](https://unilesa-atlas.vercel.app/) · [Library](https://atlas-library-henna.vercel.app/)
+[Atlas](https://atlaspage-psi.vercel.app/) · [Atlas AI](https://unilesa-atlas.vercel.app/) · [Atlas Library](https://atlas-library-henna.vercel.app/)
 
 **Lyte** — An electricity monitoring and student community platform for web and Android.
 
