@@ -1,11 +1,10 @@
-
 # av¡đホ
 
 Creative Developer · AI Security · Nigeria
 
 ---
 
-I build software and digital products at the intersection of **artificial intelligence, cybersecurity and design**, with a focus on AI security and agentic systems.
+I build software and digital products at the intersection of **artificial intelligence, cybersecurity, engineering and design**, with a focus on AI security, agentic systems and intuitive digital experiences.
 
 ### Currently building
 
@@ -13,7 +12,9 @@ I build software and digital products at the intersection of **artificial intell
 
 [Atlas](https://atlaspage-psi.vercel.app/) · [Atlas AI](https://unilesa-atlas.vercel.app/) · [Atlas Library](https://atlas-library-henna.vercel.app/)
 
-**Lyte** — An electricity monitoring and student community platform for web and Android.
+**LYTE** — An electricity monitoring and student community platform for web and Android, featuring area-based power updates and community-driven reporting.
+
+[**YOINK!**](https://yoink-topaz.vercel.app/) — An open-source universal media downloader and converter for videos, audio and images across multiple platforms, featuring automatic platform detection, flexible formats, smart quality selection, media trimming and seamless downloads.
 
 ### Other work
 
@@ -22,13 +23,15 @@ I build software and digital products at the intersection of **artificial intell
 ### Engineering
 
 **Languages** · Python, JavaScript, SQL, PowerShell  
-**Stack** · React, Node.js, Express, Flask, PostgreSQL, Supabase  
-**AI** · Ollama, Groq, LLM Integration  
-**Infrastructure** · Linux, Git, Vercel, Render
+**Frontend & Mobile** · React, Vite, Tailwind CSS, shadcn/ui, Three.js, Capacitor  
+**Backend & APIs** · Node.js, Express, Flask, REST APIs  
+**Databases & Storage** · PostgreSQL, Supabase, SQLite  
+**AI & Integration** · Ollama, Groq, LLM Integration, Knowledge Retrieval  
+**Infrastructure** · Linux, Git, GitHub Actions, Vercel, Render, PM2
 
 ### Research interests
 
-AI Security · Agentic Security · Web Application Security · Vulnerability Research
+AI Security · Agentic Security · LLM Security · Prompt Injection · Web Application Security · Vulnerability Research
 
 ### Background
 
